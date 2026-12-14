@@ -1,0 +1,25 @@
+text,label
+Your account is suspended. Verify your password immediately at http://secure-login-example.test,phishing
+"Congratulations, you won a prize! Click here now to claim your reward: www.claim-prize.test",phishing
+Urgent security alert: confirm your bank login details to avoid account closure.,phishing
+Update payment information immediately using this link https://payment-check.test,phishing
+"Dear customer, your mailbox is full. Login and verify your account now.",phishing
+You have been selected as a winner. Send your details to claim the limited time offer!,phishing
+Please confirm your password to prevent your account from being suspended.,phishing
+Final notice: unusual activity detected. Click here to secure your account.,phishing
+Your invoice is overdue. Open http://invoice-review.test and pay today.,phishing
+We noticed a problem with your bank account. Verify your identity immediately.,phishing
+"Hello, the meeting agenda is attached. Please review it before tomorrow's meeting.",safe
+"Hi team, our weekly project meeting will begin at 10 AM on Monday.",safe
+Thank you for your order. Your receipt is available in your customer account.,safe
+The library will be closed this Sunday. Regular hours resume on Monday.,safe
+Please find the notes from today's lecture attached to this email.,safe
+Your appointment is confirmed for 3 PM on Thursday. Thank you.,safe
+The team lunch has been moved to Friday. Please let me know if you can attend.,safe
+Here is the report you requested. Let me know if you have questions.,safe
+Your monthly newsletter is ready. You can read it on our official website.,safe
+Reminder: the assignment deadline is next Wednesday. Please submit it on time.,safe
+The office will have a scheduled maintenance window this weekend.,safe
+Thanks for your feedback. We will discuss your suggestions in our next review.,safe
+Your class timetable has been updated. Please check the student portal as usual.,safe
+The package was delivered today. Thank you for shopping with us.,safe
